@@ -12,7 +12,7 @@ html { scroll-behavior: smooth; }
 .fade-in, .fade-in-up, .slide-in-right {
   opacity: 0;
   transform: translateY(30px);
-  transition: opacity 0.8s cubic-bezier(.4,0,.2,1), transform 0.8s cubic-bezier(.4,0,.2,1);
+  transition: opacity 0.4s cubic-bezier(.4,0,.2,1), transform 0.4s cubic-bezier(.4,0,.2,1);
 }
 .fade-in.visible, .fade-in-up.visible {
   opacity: 1;
