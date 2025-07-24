@@ -68,311 +68,286 @@
   </section>
 
   <!-- MENU SECTION -->
-  <section id="menu" class="max-w-7xl mx-auto px-4 py-20">
-    <h2 class="font-title text-4xl md:text-5xl text-primary mb-12 text-center">Notre carte</h2>
-    <div class="fade-in grid grid-cols-1 lg:grid-cols-2 gap-10 mb-10 relative">
-      <!-- Colonne Burgers -->
-      <div>
-        <h3 class="font-title text-2xl text-primary mb-6 text-center lg:text-left">Burgers (avec frites)</h3>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <!-- Le Classique -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden">
-              <!-- <img src="URL_IMAGE" alt="Le Classique" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" loading="lazy"> -->
-            </div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Classique</h4>
-                <span class="font-bold text-accent text-base">12,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Salade, Tomate, Pickles, Oignons, Ketchup</p>
-            </div>
+  <section id="menu" class="max-w-7xl mx-auto px-2 sm:px-4 py-20">
+    <h2 class="font-title text-4xl md:text-5xl text-primary mb-8 text-center">Notre carte</h2>
+    <!-- Navigation sticky horizontale mobile -->
+    <nav class="flex gap-4 overflow-x-auto sticky top-16 z-20 bg-blanc py-2 px-1 mb-6 border-b border-gray-100 lg:hidden">
+      <a href="#burgers" class="px-4 py-2 rounded-full bg-primary text-blanc font-bold whitespace-nowrap">Burgers</a>
+      <a href="#baguettes" class="px-4 py-2 rounded-full bg-accent text-noir font-bold whitespace-nowrap">Pains Baguette</a>
+      <a href="#supplements" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Suppléments</a>
+      <a href="#menus" class="px-4 py-2 rounded-full bg-accent/10 text-accent font-bold whitespace-nowrap">Menus</a>
+      <a href="#grignoter" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">À Grignoter</a>
+      <a href="#salades" class="px-4 py-2 rounded-full bg-accent/10 text-accent font-bold whitespace-nowrap">Salades</a>
+      <a href="#plats" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Plats</a>
+    </nav>
+    <!-- Burgers -->
+    <div id="burgers" class="mb-10">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Burgers (avec frites)</h3>
+      <div class="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+        <!-- Le Classique -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden">
+            <!-- <img src="URL_IMAGE" alt="Le Classique" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" loading="lazy"> -->
           </div>
-          <!-- Le Chicken -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Chicken</h4>
-                <span class="font-bold text-accent text-base">15,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Filet d’escalope de poulet pané, Cheddar, Salade, Pickles, Tomate, Oignons, Ketchup/Mayonnaise</p>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Classique</h4>
+              <span class="font-bold text-accent text-base">12,00 €</span>
             </div>
-          </div>
-          <!-- Le Chèvre -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Chèvre</h4>
-                <span class="font-bold text-accent text-base">17,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Chèvre, Noix, Aubergine, Pickles, Salade, Sauce moutarde-miel</p>
-            </div>
-          </div>
-          <!-- Le Frenchy -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Frenchy</h4>
-                <span class="font-bold text-accent text-base">16,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Bacon, Œuf, Cheddar, Tomate, Pickles, Salade, Oignons, Sauce moutarde-miel</p>
-            </div>
-          </div>
-          <!-- Le Végé -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Végé</h4>
-                <span class="font-bold text-accent text-base">16,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Pomme de terre gratinée, Courgette, Aubergine, Tomate, Pickles, Salade, Confit d’oignons</p>
-            </div>
-          </div>
-          <!-- Le Fromager -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Fromager</h4>
-                <span class="font-bold text-accent text-base">16,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Champignons de Paris, Oignons rouges, Salade, Pickles, Sauce fromagère au bleu d’Auvergne</p>
-            </div>
-          </div>
-          <!-- Le Double-Cheese -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Double-Cheese</h4>
-                <span class="font-bold text-accent text-base">18,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Double steak haché, Double cheddar, Bacon, Oignons rouges, Tomate, Pickles, Salade, Biggie</p>
-            </div>
-          </div>
-          <!-- Le Coulant -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Coulant <span class="text-xs text-accent">(signature OuiChef!)</span></h4>
-                <span class="font-bold text-accent text-base">19,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Bacon, Oignons pickles, Sauce BBQ</p>
-            </div>
-          </div>
-          <!-- Le Flambé -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Flambé <span class="text-xs text-accent">(signature OuiChef!)</span></h4>
-                <span class="font-bold text-accent text-base">20,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Guacamole, Poivrons marinés, Confit d’oignons, Écrasé de chips mexicaines, Sauce Sriracha</p>
-            </div>
-          </div>
-          <!-- La Raclette -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">La Raclette <span class="text-xs text-accent">(nouveauté)</span></h4>
-                <span class="font-bold text-accent text-base">18,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Pain buns brioché, Roquette, Oignon confit, Tomate, Pickles, Sauce blanche, Steak, Pomme de terre gratinée, Bacon</p>
-            </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Salade, Tomate, Pickles, Oignons, Ketchup</p>
           </div>
         </div>
-      </div>
-      <!-- Barre de séparation verticale -->
-      <div class="hidden lg:block menu-separator"></div>
-      <!-- Colonne Pains Baguette -->
-      <div>
-        <h3 class="font-title text-2xl text-primary mb-6 text-center lg:text-left">Pains Baguette</h3>
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-          <!-- Le Basique -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Basique</h4>
-                <span class="font-bold text-accent text-base">15,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Escalope de poulet à la crème et à l’ail, persil et herbes de Provence, Cheddar, Boursin, Salade, Oignons</p>
+        <!-- Le Chicken -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Chicken</h4>
+              <span class="font-bold text-accent text-base">15,00 €</span>
             </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Filet d’escalope de poulet pané, Cheddar, Salade, Pickles, Tomate, Oignons, Ketchup/Mayonnaise</p>
           </div>
-          <!-- Le Mixte -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Mixte</h4>
-                <span class="font-bold text-accent text-base">15,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Viande hachée, Escalope de poulet à la crème et herbes de Provence, Cheddar, Tomate, Boursin, Salade, Oignons</p>
+        </div>
+        <!-- Le Chèvre -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Chèvre</h4>
+              <span class="font-bold text-accent text-base">17,00 €</span>
             </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Chèvre, Noix, Aubergine, Pickles, Salade, Sauce moutarde-miel</p>
           </div>
-          <!-- Le Gourmand -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Gourmand</h4>
-                <span class="font-bold text-accent text-base">15,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Viande hachée, œuf, Cheddar, Tomate, Persil, Salade et Oignons</p>
+        </div>
+        <!-- Le Frenchy -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Frenchy</h4>
+              <span class="font-bold text-accent text-base">16,00 €</span>
             </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Bacon, Œuf, Cheddar, Tomate, Pickles, Salade, Oignons, Sauce moutarde-miel</p>
           </div>
-          <!-- L’Indien -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">L’Indien</h4>
-                <span class="font-bold text-accent text-base">15,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Escalope de poulet marinée au Curry, Cheddar, Persil et herbes de Provence, Tomate, Sauce fromagère maison, Boursin, Salade et Oignons</p>
+        </div>
+        <!-- Le Végé -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Végé</h4>
+              <span class="font-bold text-accent text-base">16,00 €</span>
             </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Pomme de terre gratinée, Courgette, Aubergine, Tomate, Pickles, Salade, Confit d’oignons</p>
           </div>
-          <!-- Le Spécial -->
-          <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
-            <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
-            <div class="p-4 flex-1 flex flex-col">
-              <div class="flex justify-between items-center mb-1">
-                <h4 class="font-title text-lg text-primary">Le Spécial</h4>
-                <span class="font-bold text-accent text-base">16,00 €</span>
-              </div>
-              <p class="text-xs text-noir flex-1">Viande hachée, Chèvre, Bacon, Sauce samouraï, Salade, Tomate, Oignons</p>
+        </div>
+        <!-- Le Fromager -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Fromager</h4>
+              <span class="font-bold text-accent text-base">16,00 €</span>
             </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Champignons de Paris, Oignons rouges, Salade, Pickles, Sauce fromagère au bleu d’Auvergne</p>
+          </div>
+        </div>
+        <!-- Le Double-Cheese -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Double-Cheese</h4>
+              <span class="font-bold text-accent text-base">18,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Double steak haché, Double cheddar, Bacon, Oignons rouges, Tomate, Pickles, Salade, Biggie</p>
+          </div>
+        </div>
+        <!-- Le Coulant -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Coulant <span class="text-xs text-accent">(signature OuiChef!)</span></h4>
+              <span class="font-bold text-accent text-base">19,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Bacon, Oignons pickles, Sauce BBQ</p>
+          </div>
+        </div>
+        <!-- Le Flambé -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Flambé <span class="text-xs text-accent">(signature OuiChef!)</span></h4>
+              <span class="font-bold text-accent text-base">20,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Viande hachée, Cheddar, Guacamole, Poivrons marinés, Confit d’oignons, Écrasé de chips mexicaines, Sauce Sriracha</p>
+          </div>
+        </div>
+        <!-- La Raclette -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">La Raclette <span class="text-xs text-accent">(nouveauté)</span></h4>
+              <span class="font-bold text-accent text-base">18,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Pain buns brioché, Roquette, Oignon confit, Tomate, Pickles, Sauce blanche, Steak, Pomme de terre gratinée, Bacon</p>
           </div>
         </div>
       </div>
     </div>
-    <!-- Suppléments & autres sous-menus compacts -->
-    <div class="fade-in grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-      <!-- Suppléments Burgers -->
-      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center mr-4">
-          <!-- Icône frites -->
-          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 21h14a1 1 0 0 0 1-1v-5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v5a1 1 0 0 0 1 1zm2-7V5a2 2 0 1 1 4 0v9m4-9a2 2 0 1 1 4 0v9"/></svg>
+    <!-- Pains Baguette -->
+    <div id="baguettes" class="mb-10">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Pains Baguette</h3>
+      <div class="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+        <!-- Le Basique -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Basique</h4>
+              <span class="font-bold text-accent text-base">15,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Escalope de poulet à la crème et à l’ail, persil et herbes de Provence, Cheddar, Boursin, Salade, Oignons</p>
+          </div>
         </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">Suppléments Burgers</h4>
-          <ul class="text-xs space-y-1">
-            <li class="flex justify-between"><span>Frites</span><span class="font-bold text-accent">3,50 €</span></li>
-            <li class="flex justify-between"><span>Frites + Cheddar</span><span class="font-bold text-accent">4,00 €</span></li>
-            <li class="flex justify-between"><span>Frites + Cheddar & bacon</span><span class="font-bold text-accent">4,50 €</span></li>
-            <li class="flex justify-between"><span>Fromage</span><span class="font-bold text-accent">1,50 €</span></li>
-            <li class="flex justify-between"><span>Bacon</span><span class="font-bold text-accent">2,50 €</span></li>
-            <li class="flex justify-between"><span>Œuf poché</span><span class="font-bold text-accent">1,50 €</span></li>
-            <li class="flex justify-between"><span>Viande hachée</span><span class="font-bold text-accent">3,00 €</span></li>
-          </ul>
+        <!-- Le Mixte -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Mixte</h4>
+              <span class="font-bold text-accent text-base">15,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Viande hachée, Escalope de poulet à la crème et herbes de Provence, Cheddar, Tomate, Boursin, Salade, Oignons</p>
+          </div>
         </div>
-      </div>
-      <!-- Menus Midi -->
-      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mr-4">
-          <!-- Icône menu midi -->
-          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        <!-- Le Gourmand -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Gourmand</h4>
+              <span class="font-bold text-accent text-base">15,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Viande hachée, œuf, Cheddar, Tomate, Persil, Salade et Oignons</p>
+          </div>
         </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">Menus Midi (mardi au vendredi inclus – week-end exclus)</h4>
-          <ul class="text-xs space-y-1">
-            <li class="flex justify-between"><span>Menu Midi</span><span class="font-bold text-accent">12,00 €</span></li>
-            <li class="flex justify-between"><span>Menu Midi + Boisson 33cl</span><span class="font-bold text-accent">13,00 €</span></li>
-          </ul>
-          <h4 class="font-title text-base text-primary mt-4 mb-2">Menu P’tit Chef (-11 ans)</h4>
-          <ul class="text-xs space-y-1">
-            <li>Cheeseburger ou nuggets (x6) ou steak à cheval</li>
-            <li>Frites + Caprisun + Surprise</li>
-          </ul>
+        <!-- L’Indien -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">L’Indien</h4>
+              <span class="font-bold text-accent text-base">15,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Escalope de poulet marinée au Curry, Cheddar, Persil et herbes de Provence, Tomate, Sauce fromagère maison, Boursin, Salade et Oignons</p>
+          </div>
         </div>
-      </div>
-    </div>
-    <div class="fade-in grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-      <!-- À Grignoter -->
-      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mr-4">
-          <!-- Icône snack -->
-          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M8 16h8"/></svg>
-        </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">À Grignoter</h4>
-          <ul class="text-xs space-y-1">
-            <li class="flex justify-between"><span>Mozza Stick (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
-            <li class="flex justify-between"><span>Nuggets (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
-            <li class="flex justify-between"><span>Wings (x6)</span><span class="font-bold text-accent">10,00 €</span></li>
-            <li class="flex justify-between"><span>Assiette assortiment (3 pièces de chaque)</span><span class="font-bold text-accent">10,00 €</span></li>
-            <li class="flex justify-between"><span>Donuts de poulet frit (x2)</span><span class="font-bold text-accent">15,00 €</span></li>
-            <li class="text-xs">(+ Frites + Salade)</li>
-          </ul>
-        </div>
-      </div>
-      <!-- Salades -->
-      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center mr-4">
-          <!-- Icône salade -->
-          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg>
-        </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">Salades</h4>
-          <ul class="text-xs space-y-1">
-            <li><span>La César</span> <span class="font-bold text-accent">15,50 €</span></li>
-            <li class="text-xs">Salade, Poulet, Croûtons à l’ail, Copeaux de Parmesan, Tomate, Olives noires et Sauce César</li>
-            <li><span>La Chèvre</span> <span class="font-bold text-accent">16,00 €</span></li>
-            <li class="text-xs">Salade, Toasts de Chèvre chaud, Noix, Maïs, Tomate, Huile d’olive</li>
-          </ul>
+        <!-- Le Spécial -->
+        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+          <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
+          <div class="p-4 flex-1 flex flex-col">
+            <div class="flex justify-between items-center mb-1">
+              <h4 class="font-title text-lg text-primary">Le Spécial</h4>
+              <span class="font-bold text-accent text-base">16,00 €</span>
+            </div>
+            <p class="text-xs text-noir flex-1">Viande hachée, Chèvre, Bacon, Sauce samouraï, Salade, Tomate, Oignons</p>
+          </div>
         </div>
       </div>
     </div>
-    <div class="fade-in grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-      <!-- Plats (avec garniture au choix) -->
-      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center mr-4">
-          <!-- Icône plat chaud -->
-          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v2m0 4v2m0 4v2m-6 4h12a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2z"/></svg>
-        </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">Plats (avec garniture au choix)</h4>
-          <ul class="text-xs space-y-1">
-            <li class="flex justify-between"><span>Escalope normande</span><span class="font-bold text-accent">18,50 €</span></li>
-            <li class="flex justify-between"><span>Poulet braisé</span><span class="font-bold text-accent">17,50 €</span></li>
-            <li class="flex justify-between"><span>Poulet farci au bacon</span><span class="font-bold text-accent">20,00 €</span></li>
-            <li class="flex justify-between"><span>Trio de brochettes (veau, dinde, bœuf)</span><span class="font-bold text-accent">22,00 €</span></li>
-          </ul>
-          <h4 class="font-title text-base text-primary mt-4 mb-2">Garnitures des plats</h4>
-          <ul class="text-xs space-y-1">
-            <li>Frites</li>
-            <li>Haricots verts à l’ail</li>
-            <li>Gratin dauphinois</li>
-            <li>Supplément garniture <span class="font-bold text-accent">5,00 €</span></li>
-          </ul>
-        </div>
+    <!-- Suppléments -->
+    <div id="supplements" class="mb-10">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Suppléments Burgers</h3>
+      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">Suppléments Burgers</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Frites</span><span class="font-bold text-accent">3,50 €</span></li>
+          <li class="flex justify-between"><span>Frites + Cheddar</span><span class="font-bold text-accent">4,00 €</span></li>
+          <li class="flex justify-between"><span>Frites + Cheddar & bacon</span><span class="font-bold text-accent">4,50 €</span></li>
+          <li class="flex justify-between"><span>Fromage</span><span class="font-bold text-accent">1,50 €</span></li>
+          <li class="flex justify-between"><span>Bacon</span><span class="font-bold text-accent">2,50 €</span></li>
+          <li class="flex justify-between"><span>Œuf poché</span><span class="font-bold text-accent">1,50 €</span></li>
+          <li class="flex justify-between"><span>Viande hachée</span><span class="font-bold text-accent">3,00 €</span></li>
+        </ul>
       </div>
-      <!-- Sauces & Boissons -->
-      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4 flex items-start">
-        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mr-4">
-          <!-- Icône boisson -->
-          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4m-4-4V5a2 2 0 1 1 4 0v12m4-12a2 2 0 1 1 4 0v12"/></svg>
-        </div>
-        <div class="flex-1">
-          <h4 class="font-title text-base text-primary mb-2">Sauces Maison</h4>
-          <ul class="text-xs space-y-1">
-            <li>Poivre</li>
-            <li>Fromagère au bleu d’Auvergne</li>
-          </ul>
-          <h4 class="font-title text-base text-primary mt-4 mb-2">Boissons</h4>
-          <ul class="text-xs space-y-1">
-            <li class="flex justify-between"><span>Boisson 33 cl</span><span class="font-bold text-accent">2,00 €</span></li>
-            <li class="flex justify-between"><span>Bouteille 50 cl</span><span class="font-bold text-accent">3,50 €</span></li>
-            <li class="flex justify-between"><span>Café</span><span class="font-bold text-accent">2,50 €</span></li>
-          </ul>
-        </div>
+    </div>
+    <!-- Menus -->
+    <div id="menus" class="mb-10">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Menus Midi & P'tit Chef</h3>
+      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">Menus Midi (mardi au vendredi inclus – week-end exclus)</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Menu Midi</span><span class="font-bold text-accent">12,00 €</span></li>
+          <li class="flex justify-between"><span>Menu Midi + Boisson 33cl</span><span class="font-bold text-accent">13,00 €</span></li>
+        </ul>
+        <h4 class="font-title text-base text-primary mt-4 mb-2">Menu P’tit Chef (-11 ans)</h4>
+        <ul class="text-xs space-y-1">
+          <li>Cheeseburger ou nuggets (x6) ou steak à cheval</li>
+          <li>Frites + Caprisun + Surprise</li>
+        </ul>
+      </div>
+    </div>
+    <!-- À Grignoter -->
+    <div id="grignoter" class="mb-10">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">À Grignoter</h3>
+      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">À Grignoter</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Mozza Stick (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
+          <li class="flex justify-between"><span>Nuggets (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
+          <li class="flex justify-between"><span>Wings (x6)</span><span class="font-bold text-accent">10,00 €</span></li>
+          <li class="flex justify-between"><span>Assiette assortiment (3 pièces de chaque)</span><span class="font-bold text-accent">10,00 €</span></li>
+          <li class="flex justify-between"><span>Donuts de poulet frit (x2)</span><span class="font-bold text-accent">15,00 €</span></li>
+          <li class="text-xs">(+ Frites + Salade)</li>
+        </ul>
+      </div>
+    </div>
+    <!-- Salades -->
+    <div id="salades" class="mb-10">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Salades</h3>
+      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">Salades</h4>
+        <ul class="text-xs space-y-1">
+          <li><span>La César</span> <span class="font-bold text-accent">15,50 €</span></li>
+          <li class="text-xs">Salade, Poulet, Croûtons à l’ail, Copeaux de Parmesan, Tomate, Olives noires et Sauce César</li>
+          <li><span>La Chèvre</span> <span class="font-bold text-accent">16,00 €</span></li>
+          <li class="text-xs">Salade, Toasts de Chèvre chaud, Noix, Maïs, Tomate, Huile d’olive</li>
+        </ul>
+      </div>
+    </div>
+    <!-- Plats -->
+    <div id="plats" class="mb-10">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Plats & Boissons</h3>
+      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">Plats (avec garniture au choix)</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Escalope normande</span><span class="font-bold text-accent">18,50 €</span></li>
+          <li class="flex justify-between"><span>Poulet braisé</span><span class="font-bold text-accent">17,50 €</span></li>
+          <li class="flex justify-between"><span>Poulet farci au bacon</span><span class="font-bold text-accent">20,00 €</span></li>
+          <li class="flex justify-between"><span>Trio de brochettes (veau, dinde, bœuf)</span><span class="font-bold text-accent">22,00 €</span></li>
+        </ul>
+        <h4 class="font-title text-base text-primary mt-4 mb-2">Garnitures des plats</h4>
+        <ul class="text-xs space-y-1">
+          <li>Frites</li>
+          <li>Haricots verts à l’ail</li>
+          <li>Gratin dauphinois</li>
+          <li>Supplément garniture <span class="font-bold text-accent">5,00 €</span></li>
+        </ul>
+        <h4 class="font-title text-base text-primary mt-4 mb-2">Sauces Maison</h4>
+        <ul class="text-xs space-y-1">
+          <li>Poivre</li>
+          <li>Fromagère au bleu d’Auvergne</li>
+        </ul>
+        <h4 class="font-title text-base text-primary mt-4 mb-2">Boissons</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Boisson 33 cl</span><span class="font-bold text-accent">2,00 €</span></li>
+          <li class="flex justify-between"><span>Bouteille 50 cl</span><span class="font-bold text-accent">3,50 €</span></li>
+          <li class="flex justify-between"><span>Café</span><span class="font-bold text-accent">2,50 €</span></li>
+        </ul>
       </div>
     </div>
   </section>
