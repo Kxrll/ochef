@@ -1,0 +1,41 @@
+/* Polices Google Fonts (à inclure dans le HTML via <link>) */
+
+html { scroll-behavior: smooth; }
+
+.parallax-hero {
+  background-image: url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s cubic-bezier(.4,0,.2,1), transform 0.8s cubic-bezier(.4,0,.2,1);
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: none;
+}
+
+.zoom-hover {
+  transition: transform 0.4s cubic-bezier(.4,0,.2,1);
+}
+.zoom-hover:hover {
+  transform: scale(1.05);
+}
+
+/* Pour la barre verticale de séparation du menu */
+@media (min-width: 1024px) {
+  .menu-separator {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    width: 1px;
+    background: #e5e7eb; /* gray-200 */
+    transform: translateX(-50%);
+    z-index: 10;
+  }
+} 

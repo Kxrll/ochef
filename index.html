@@ -28,30 +28,7 @@
   <!-- Polices Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Bebas+Neue:wght@400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico">
-  <style>
-    html { scroll-behavior: smooth; }
-    .parallax-hero {
-      background-image: url('https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80');
-      background-size: cover;
-      background-position: center;
-      background-attachment: fixed;
-    }
-    .fade-in {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s cubic-bezier(.4,0,.2,1), transform 0.8s cubic-bezier(.4,0,.2,1);
-    }
-    .fade-in.visible {
-      opacity: 1;
-      transform: none;
-    }
-    .zoom-hover {
-      transition: transform 0.4s cubic-bezier(.4,0,.2,1);
-    }
-    .zoom-hover:hover {
-      transform: scale(1.05);
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-blanc text-noir font-body">
   <!-- HEADER -->
@@ -213,7 +190,7 @@
         </div>
       </div>
       <!-- Barre de séparation verticale -->
-      <div class="hidden lg:block absolute top-0 bottom-0 left-1/2 w-px bg-gray-200" style="transform: translateX(-50%);"></div>
+      <div class="hidden lg:block menu-separator"></div>
       <!-- Colonne Pains Baguette -->
       <div>
         <h3 class="font-title text-2xl text-primary mb-6 text-center lg:text-left">Pains Baguette</h3>
@@ -354,34 +331,48 @@
       </div>
     </div>
     <div class="fade-in grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
-      <div class="bg-blanc rounded-xl shadow-md p-4">
-        <h4 class="font-title text-base text-primary mb-2">Plats (avec garniture au choix)</h4>
-        <ul class="text-xs space-y-1">
-          <li class="flex justify-between"><span>Escalope normande</span><span class="font-bold text-accent">18,50 €</span></li>
-          <li class="flex justify-between"><span>Poulet braisé</span><span class="font-bold text-accent">17,50 €</span></li>
-          <li class="flex justify-between"><span>Poulet farci au bacon</span><span class="font-bold text-accent">20,00 €</span></li>
-          <li class="flex justify-between"><span>Trio de brochettes (veau, dinde, bœuf)</span><span class="font-bold text-accent">22,00 €</span></li>
-        </ul>
-        <h4 class="font-title text-base text-primary mt-4 mb-2">Garnitures des plats</h4>
-        <ul class="text-xs space-y-1">
-          <li>Frites</li>
-          <li>Haricots verts à l’ail</li>
-          <li>Gratin dauphinois</li>
-          <li>Supplément garniture <span class="font-bold text-accent">5,00 €</span></li>
-        </ul>
+      <!-- Plats (avec garniture au choix) -->
+      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4 flex items-start">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-accent/20 flex items-center justify-center mr-4">
+          <!-- Icône plat chaud -->
+          <svg class="w-7 h-7 text-accent" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v2m0 4v2m0 4v2m-6 4h12a2 2 0 0 0 2-2v-2a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2z"/></svg>
+        </div>
+        <div class="flex-1">
+          <h4 class="font-title text-base text-primary mb-2">Plats (avec garniture au choix)</h4>
+          <ul class="text-xs space-y-1">
+            <li class="flex justify-between"><span>Escalope normande</span><span class="font-bold text-accent">18,50 €</span></li>
+            <li class="flex justify-between"><span>Poulet braisé</span><span class="font-bold text-accent">17,50 €</span></li>
+            <li class="flex justify-between"><span>Poulet farci au bacon</span><span class="font-bold text-accent">20,00 €</span></li>
+            <li class="flex justify-between"><span>Trio de brochettes (veau, dinde, bœuf)</span><span class="font-bold text-accent">22,00 €</span></li>
+          </ul>
+          <h4 class="font-title text-base text-primary mt-4 mb-2">Garnitures des plats</h4>
+          <ul class="text-xs space-y-1">
+            <li>Frites</li>
+            <li>Haricots verts à l’ail</li>
+            <li>Gratin dauphinois</li>
+            <li>Supplément garniture <span class="font-bold text-accent">5,00 €</span></li>
+          </ul>
+        </div>
       </div>
-      <div class="bg-blanc rounded-xl shadow-md p-4">
-        <h4 class="font-title text-base text-primary mb-2">Sauces Maison</h4>
-        <ul class="text-xs space-y-1">
-          <li>Poivre</li>
-          <li>Fromagère au bleu d’Auvergne</li>
-        </ul>
-        <h4 class="font-title text-base text-primary mt-4 mb-2">Boissons</h4>
-        <ul class="text-xs space-y-1">
-          <li class="flex justify-between"><span>Boisson 33 cl</span><span class="font-bold text-accent">2,00 €</span></li>
-          <li class="flex justify-between"><span>Bouteille 50 cl</span><span class="font-bold text-accent">3,50 €</span></li>
-          <li class="flex justify-between"><span>Café</span><span class="font-bold text-accent">2,50 €</span></li>
-        </ul>
+      <!-- Sauces & Boissons -->
+      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4 flex items-start">
+        <div class="flex-shrink-0 w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center mr-4">
+          <!-- Icône boisson -->
+          <svg class="w-7 h-7 text-primary" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8 21h8M12 17v4m-4-4V5a2 2 0 1 1 4 0v12m4-12a2 2 0 1 1 4 0v12"/></svg>
+        </div>
+        <div class="flex-1">
+          <h4 class="font-title text-base text-primary mb-2">Sauces Maison</h4>
+          <ul class="text-xs space-y-1">
+            <li>Poivre</li>
+            <li>Fromagère au bleu d’Auvergne</li>
+          </ul>
+          <h4 class="font-title text-base text-primary mt-4 mb-2">Boissons</h4>
+          <ul class="text-xs space-y-1">
+            <li class="flex justify-between"><span>Boisson 33 cl</span><span class="font-bold text-accent">2,00 €</span></li>
+            <li class="flex justify-between"><span>Bouteille 50 cl</span><span class="font-bold text-accent">3,50 €</span></li>
+            <li class="flex justify-between"><span>Café</span><span class="font-bold text-accent">2,50 €</span></li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
