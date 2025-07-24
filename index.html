@@ -28,6 +28,8 @@
   <!-- Polices Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Bebas+Neue:wght@400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
   <link rel="icon" href="favicon.ico">
+  <link rel="preload" href="style.css" as="style">
+  <link rel="preload" href="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" as="image">
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-blanc text-noir font-body">
@@ -68,7 +70,7 @@
     <div class="absolute inset-0 block lg:hidden z-0">
       <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=800&q=80" alt="Burger" class="w-full h-full object-cover" style="opacity:0.35;" loading="lazy">
     </div>
-    <div class="bg-black bg-opacity-60 p-8 rounded-xl shadow-lg max-w-2xl mx-auto relative z-10">
+    <div class="p-8 rounded-xl shadow-lg max-w-2xl mx-auto relative z-10">
       <h1 class="font-title text-5xl md:text-7xl text-blanc mb-4 tracking-widest">Les meilleurs burgers artisanaux de la ville</h1>
       <a href="#menu" class="inline-block bg-primary text-blanc font-bold px-8 py-4 rounded-full text-xl shadow-lg transition-colors duration-300 hover:bg-accent hover:text-noir">Voir le menu</a>
     </div>
@@ -408,5 +410,9 @@
 
   <!-- JS -->
   <script src="main.js"></script>
+  <script>
+// Forcer le scroll tout en haut au chargement initial
+window.addEventListener('DOMContentLoaded', () => { window.scrollTo(0, 0); });
+</script>
 </body>
 </html> 
