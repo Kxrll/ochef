@@ -34,7 +34,7 @@ html { scroll-behavior: smooth; }
     bottom: 0;
     left: 50%;
     width: 1px;
-    background: #e5e7eb; /* gray-200 */
+    background: #F2A900; /* accent jaune */
     transform: translateX(-50%);
     z-index: 10;
   }
