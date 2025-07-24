@@ -413,7 +413,9 @@
   <script>
 // Forcer le scroll tout en haut au chargement initial, même si une ancre est présente
 window.addEventListener('DOMContentLoaded', () => {
+  setTimeout(() => { window.scrollTo(0, 0); }, 10);
   setTimeout(() => { window.scrollTo(0, 0); }, 50);
+  setTimeout(() => { window.scrollTo(0, 0); }, 120);
 });
 </script>
 </body>
