@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Oui Chef! - Les meilleurs burgers artisanaux de la ville</title>
-  <meta name="description" content="Oui Chef! - Restaurant street-food à [Ville]. Découvrez nos burgers, plats, salades, desserts et menus gourmands, préparés avec des produits frais.">
+  <meta name="description" content="Oui Chef! - Restaurant street-food à Clamart. Découvrez nos burgers, plats, salades, desserts et menus gourmands, préparés avec des produits frais.">
   <!-- Tailwind CSS CDN avec palette personnalisée -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -74,20 +74,19 @@
     <nav class="flex gap-4 overflow-x-auto sticky top-16 z-20 bg-blanc py-2 px-1 mb-6 border-b border-gray-100 lg:hidden">
       <a href="#burgers" class="px-4 py-2 rounded-full bg-primary text-blanc font-bold whitespace-nowrap">Burgers</a>
       <a href="#baguettes" class="px-4 py-2 rounded-full bg-accent text-noir font-bold whitespace-nowrap">Pains Baguette</a>
-      <a href="#supplements" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Suppléments</a>
       <a href="#menus" class="px-4 py-2 rounded-full bg-accent/10 text-accent font-bold whitespace-nowrap">Menus</a>
+      <a href="#plats" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Plats</a>
       <a href="#grignoter" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">À Grignoter</a>
       <a href="#salades" class="px-4 py-2 rounded-full bg-accent/10 text-accent font-bold whitespace-nowrap">Salades</a>
-      <a href="#plats" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Plats</a>
     </nav>
     <!-- Barre horizontale mobile (entre les deux colonnes) -->
     <!-- (barre horizontale mobile supprimée, séparation uniquement sur desktop) -->
     <!-- Burgers -->
-    <div id="burgers" class="mb-10">
-      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Burgers (avec frites)</h3>
+    <div id="burgers" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3 fade-in-up">Burgers (avec frites)</h3>
       <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
         <!-- Le Classique -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden">
             <!-- <img src="URL_IMAGE" alt="Le Classique" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" loading="lazy"> -->
           </div>
@@ -100,7 +99,7 @@
           </div>
         </div>
         <!-- Le Chicken -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -111,7 +110,7 @@
           </div>
         </div>
         <!-- Le Chèvre -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -122,7 +121,7 @@
           </div>
         </div>
         <!-- Le Frenchy -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -133,7 +132,7 @@
           </div>
         </div>
         <!-- Le Végé -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -144,7 +143,7 @@
           </div>
         </div>
         <!-- Le Fromager -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -155,7 +154,7 @@
           </div>
         </div>
         <!-- Le Double-Cheese -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -166,7 +165,7 @@
           </div>
         </div>
         <!-- Le Coulant -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -177,7 +176,7 @@
           </div>
         </div>
         <!-- Le Flambé -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -188,7 +187,7 @@
           </div>
         </div>
         <!-- La Raclette -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -201,11 +200,11 @@
       </div>
     </div>
     <!-- Pains Baguette -->
-    <div id="baguettes" class="mb-10">
-      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Pains Baguette</h3>
+    <div id="baguettes" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3 fade-in-up">Pains Baguette</h3>
       <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
         <!-- Le Basique -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -216,7 +215,7 @@
           </div>
         </div>
         <!-- Le Mixte -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -227,7 +226,7 @@
           </div>
         </div>
         <!-- Le Gourmand -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -238,7 +237,7 @@
           </div>
         </div>
         <!-- L’Indien -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -249,7 +248,7 @@
           </div>
         </div>
         <!-- Le Spécial -->
-        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -261,25 +260,9 @@
         </div>
       </div>
     </div>
-    <!-- Suppléments -->
-    <div id="supplements" class="mb-10">
-      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Suppléments Burgers</h3>
-      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4">
-        <h4 class="font-title text-base text-primary mb-2">Suppléments Burgers</h4>
-        <ul class="text-xs space-y-1">
-          <li class="flex justify-between"><span>Frites</span><span class="font-bold text-accent">3,50 €</span></li>
-          <li class="flex justify-between"><span>Frites + Cheddar</span><span class="font-bold text-accent">4,00 €</span></li>
-          <li class="flex justify-between"><span>Frites + Cheddar & bacon</span><span class="font-bold text-accent">4,50 €</span></li>
-          <li class="flex justify-between"><span>Fromage</span><span class="font-bold text-accent">1,50 €</span></li>
-          <li class="flex justify-between"><span>Bacon</span><span class="font-bold text-accent">2,50 €</span></li>
-          <li class="flex justify-between"><span>Œuf poché</span><span class="font-bold text-accent">1,50 €</span></li>
-          <li class="flex justify-between"><span>Viande hachée</span><span class="font-bold text-accent">3,00 €</span></li>
-        </ul>
-      </div>
-    </div>
     <!-- Menus -->
-    <div id="menus" class="mb-10">
-      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Menus Midi & P'tit Chef</h3>
+    <div id="menus" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3 fade-in-up">Menus Midi & P'tit Chef</h3>
       <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
         <h4 class="font-title text-base text-primary mb-2">Menus Midi (mardi au vendredi inclus – week-end exclus)</h4>
         <ul class="text-xs space-y-1">
@@ -293,37 +276,9 @@
         </ul>
       </div>
     </div>
-    <!-- À Grignoter -->
-    <div id="grignoter" class="mb-10">
-      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">À Grignoter</h3>
-      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
-        <h4 class="font-title text-base text-primary mb-2">À Grignoter</h4>
-        <ul class="text-xs space-y-1">
-          <li class="flex justify-between"><span>Mozza Stick (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
-          <li class="flex justify-between"><span>Nuggets (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
-          <li class="flex justify-between"><span>Wings (x6)</span><span class="font-bold text-accent">10,00 €</span></li>
-          <li class="flex justify-between"><span>Assiette assortiment (3 pièces de chaque)</span><span class="font-bold text-accent">10,00 €</span></li>
-          <li class="flex justify-between"><span>Donuts de poulet frit (x2)</span><span class="font-bold text-accent">15,00 €</span></li>
-          <li class="text-xs">(+ Frites + Salade)</li>
-        </ul>
-      </div>
-    </div>
-    <!-- Salades -->
-    <div id="salades" class="mb-10">
-      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Salades</h3>
-      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4">
-        <h4 class="font-title text-base text-primary mb-2">Salades</h4>
-        <ul class="text-xs space-y-1">
-          <li><span>La César</span> <span class="font-bold text-accent">15,50 €</span></li>
-          <li class="text-xs">Salade, Poulet, Croûtons à l’ail, Copeaux de Parmesan, Tomate, Olives noires et Sauce César</li>
-          <li><span>La Chèvre</span> <span class="font-bold text-accent">16,00 €</span></li>
-          <li class="text-xs">Salade, Toasts de Chèvre chaud, Noix, Maïs, Tomate, Huile d’olive</li>
-        </ul>
-      </div>
-    </div>
     <!-- Plats -->
-    <div id="plats" class="mb-10">
-      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Plats & Boissons</h3>
+    <div id="plats" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3 fade-in-up">Plats & Boissons</h3>
       <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
         <h4 class="font-title text-base text-primary mb-2">Plats (avec garniture au choix)</h4>
         <ul class="text-xs space-y-1">
@@ -349,6 +304,34 @@
           <li class="flex justify-between"><span>Boisson 33 cl</span><span class="font-bold text-accent">2,00 €</span></li>
           <li class="flex justify-between"><span>Bouteille 50 cl</span><span class="font-bold text-accent">3,50 €</span></li>
           <li class="flex justify-between"><span>Café</span><span class="font-bold text-accent">2,50 €</span></li>
+        </ul>
+      </div>
+    </div>
+    <!-- À Grignoter -->
+    <div id="grignoter" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3 fade-in-up">À Grignoter</h3>
+      <div class="bg-primary/5 border border-primary/20 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">À Grignoter</h4>
+        <ul class="text-xs space-y-1">
+          <li class="flex justify-between"><span>Mozza Stick (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
+          <li class="flex justify-between"><span>Nuggets (x6)</span><span class="font-bold text-accent">7,50 €</span></li>
+          <li class="flex justify-between"><span>Wings (x6)</span><span class="font-bold text-accent">10,00 €</span></li>
+          <li class="flex justify-between"><span>Assiette assortiment (3 pièces de chaque)</span><span class="font-bold text-accent">10,00 €</span></li>
+          <li class="flex justify-between"><span>Donuts de poulet frit (x2)</span><span class="font-bold text-accent">15,00 €</span></li>
+          <li class="text-xs">(+ Frites + Salade)</li>
+        </ul>
+      </div>
+    </div>
+    <!-- Salades -->
+    <div id="salades" class="mb-10 scroll-mt-24 fade-in-up">
+      <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3 fade-in-up">Salades</h3>
+      <div class="bg-accent/10 border border-accent/30 rounded-2xl shadow-lg p-4">
+        <h4 class="font-title text-base text-primary mb-2">Salades</h4>
+        <ul class="text-xs space-y-1">
+          <li><span>La César</span> <span class="font-bold text-accent">15,50 €</span></li>
+          <li class="text-xs">Salade, Poulet, Croûtons à l’ail, Copeaux de Parmesan, Tomate, Olives noires et Sauce César</li>
+          <li><span>La Chèvre</span> <span class="font-bold text-accent">16,00 €</span></li>
+          <li class="text-xs">Salade, Toasts de Chèvre chaud, Noix, Maïs, Tomate, Huile d’olive</li>
         </ul>
       </div>
     </div>
@@ -381,7 +364,7 @@
           <li>Mardi - Dimanche : 11h30 - 14h30 / 18h30 - 22h30</li>
           <li>Lundi : Fermé</li>
         </ul>
-        <a href="tel:+33123456789" class="bg-primary text-blanc font-bold px-6 py-3 rounded-full text-lg shadow-lg transition-colors duration-300 hover:bg-accent hover:text-noir">Appeler maintenant</a>
+        <a href="tel:0988364224" class="bg-primary text-blanc font-bold px-6 py-3 rounded-full text-lg shadow-lg transition-colors duration-300 hover:bg-accent hover:text-noir fade-in-up">Appeler maintenant</a>
       </div>
     </div>
   </section>

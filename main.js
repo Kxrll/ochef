@@ -21,18 +21,23 @@ mobileMenu.querySelectorAll('a').forEach(link => {
   });
 });
 
-// Animations au scroll (fade-in)
-function revealOnScroll() {
-  const fadeEls = document.querySelectorAll('.fade-in');
-  fadeEls.forEach(el => {
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight - 60) {
-      el.classList.add('visible');
-    }
+// Animations au scroll (fade-in, fade-in-up, slide-in)
+function animateOnScroll() {
+  const animatedEls = document.querySelectorAll('.fade-in, .fade-in-up, .slide-in-right');
+  const observer = new window.IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+  animatedEls.forEach((el, i) => {
+    el.setAttribute('data-anim-delay', (i % 5) + 1);
+    observer.observe(el);
   });
 }
-window.addEventListener('scroll', revealOnScroll);
-window.addEventListener('DOMContentLoaded', revealOnScroll);
+window.addEventListener('DOMContentLoaded', animateOnScroll);
 
 // Parallax léger sur le hero
 const hero = document.querySelector('.parallax-hero');
@@ -41,4 +46,19 @@ if (hero) {
     const offset = window.scrollY * 0.3;
     hero.style.backgroundPosition = `center calc(50% + ${offset}px)`;
   });
-} 
+}
+
+// Scroll d'ancrage ultra fluide (tous navigateurs)
+document.querySelectorAll('a[href^="#"]').forEach(link => {
+  link.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href.length > 1 && document.querySelector(href)) {
+      e.preventDefault();
+      const target = document.querySelector(href);
+      window.scrollTo({
+        top: target.offsetTop - 90, // ajuste selon la hauteur du header sticky
+        behavior: 'smooth'
+      });
+    }
+  });
+}); 
