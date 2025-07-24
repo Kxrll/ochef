@@ -24,18 +24,23 @@ mobileMenu.querySelectorAll('a').forEach(link => {
 // Animations au scroll (fade-in, fade-in-up, slide-in)
 function animateOnScroll() {
   const animatedEls = document.querySelectorAll('.fade-in, .fade-in-up, .slide-in-right');
-  const observer = new window.IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('visible');
-        observer.unobserve(entry.target);
-      }
+  if (window.innerWidth < 768) {
+    // Sur mobile, tout est visible immédiatement
+    animatedEls.forEach(el => el.classList.add('visible'));
+  } else {
+    const observer = new window.IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.15 });
+    animatedEls.forEach((el, i) => {
+      el.setAttribute('data-anim-delay', (i % 5) + 1);
+      observer.observe(el);
     });
-  }, { threshold: 0.15 });
-  animatedEls.forEach((el, i) => {
-    el.setAttribute('data-anim-delay', (i % 5) + 1);
-    observer.observe(el);
-  });
+  }
 }
 window.addEventListener('DOMContentLoaded', animateOnScroll);
 
