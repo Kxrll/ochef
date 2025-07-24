@@ -80,12 +80,14 @@
       <a href="#salades" class="px-4 py-2 rounded-full bg-accent/10 text-accent font-bold whitespace-nowrap">Salades</a>
       <a href="#plats" class="px-4 py-2 rounded-full bg-primary/10 text-primary font-bold whitespace-nowrap">Plats</a>
     </nav>
+    <!-- Barre horizontale mobile (entre les deux colonnes) -->
+    <!-- (barre horizontale mobile supprimée, séparation uniquement sur desktop) -->
     <!-- Burgers -->
     <div id="burgers" class="mb-10">
       <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3">Burgers (avec frites)</h3>
-      <div class="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+      <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
         <!-- Le Classique -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden">
             <!-- <img src="URL_IMAGE" alt="Le Classique" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-300" loading="lazy"> -->
           </div>
@@ -98,7 +100,7 @@
           </div>
         </div>
         <!-- Le Chicken -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -109,7 +111,7 @@
           </div>
         </div>
         <!-- Le Chèvre -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -120,7 +122,7 @@
           </div>
         </div>
         <!-- Le Frenchy -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -131,7 +133,7 @@
           </div>
         </div>
         <!-- Le Végé -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -142,7 +144,7 @@
           </div>
         </div>
         <!-- Le Fromager -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -153,7 +155,7 @@
           </div>
         </div>
         <!-- Le Double-Cheese -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -164,7 +166,7 @@
           </div>
         </div>
         <!-- Le Coulant -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -175,7 +177,7 @@
           </div>
         </div>
         <!-- Le Flambé -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -186,7 +188,7 @@
           </div>
         </div>
         <!-- La Raclette -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -201,9 +203,9 @@
     <!-- Pains Baguette -->
     <div id="baguettes" class="mb-10">
       <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3">Pains Baguette</h3>
-      <div class="flex flex-col gap-6 lg:grid lg:grid-cols-2">
+      <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
         <!-- Le Basique -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -214,7 +216,7 @@
           </div>
         </div>
         <!-- Le Mixte -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -225,7 +227,7 @@
           </div>
         </div>
         <!-- Le Gourmand -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -236,7 +238,7 @@
           </div>
         </div>
         <!-- L’Indien -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
@@ -247,7 +249,7 @@
           </div>
         </div>
         <!-- Le Spécial -->
-        <div class="bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all">
+        <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
             <div class="flex justify-between items-center mb-1">
