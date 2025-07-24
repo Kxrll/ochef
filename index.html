@@ -31,6 +31,11 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-blanc text-noir font-body">
+  <!-- Présentation rapide du resto tout en haut -->
+  <section class="max-w-2xl mx-auto px-4 py-3 text-center fade-in-up">
+    <p class="text-lg md:text-xl mb-2">Bienvenue chez <span class="font-title text-primary">Oui Chef!</span> à Clamart.</p>
+    <p class="text-base md:text-lg text-noir">Découvrez une expérience street-food moderne, des burgers et plats faits maison avec des produits frais, dans une ambiance conviviale et chaleureuse.<br>Retrouvez-nous au 176 avenue Victor Hugo, 92140 Clamart.</p>
+  </section>
   <!-- HEADER -->
   <header class="fixed w-full z-30 bg-blanc shadow-md">
     <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
@@ -49,11 +54,11 @@
       </button>
     </div>
     <!-- Menu mobile slide-in -->
-    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-blanc shadow-lg z-40 transform translate-x-full transition-transform duration-300 ease-in-out flex flex-col pt-20 px-8 space-y-8 text-xl font-bold">
-      <a href="#accueil" class="hover:text-primary transition">Accueil</a>
-      <a href="#menu" class="hover:text-primary transition">Menu</a>
-      <a href="#apropos" class="hover:text-primary transition">À propos</a>
-      <a href="#contact" class="hover:text-primary transition">Contact</a>
+    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-gradient-to-b from-accent via-primary/80 to-blanc shadow-2xl z-40 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col pt-20 px-8 space-y-8 text-xl font-bold rounded-l-3xl animate-slidein-menu">
+      <a href="#accueil" class="hover:text-primary transition fade-in-up" style="transition-delay:0.1s">Accueil</a>
+      <a href="#menu" class="hover:text-primary transition fade-in-up" style="transition-delay:0.2s">Menu</a>
+      <a href="#apropos" class="hover:text-primary transition fade-in-up" style="transition-delay:0.3s">À propos</a>
+      <a href="#contact" class="hover:text-primary transition fade-in-up" style="transition-delay:0.4s">Contact</a>
     </div>
     <!-- Overlay mobile -->
     <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden"></div>
@@ -89,7 +94,7 @@
     <!-- Burgers -->
     <div id="burgers" class="mb-10 scroll-mt-24 fade-in-up">
       <h3 class="font-title text-xl text-primary mb-4 border-l-4 border-primary pl-3 fade-in-up">Burgers (avec frites)</h3>
-      <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:grid-cols-2 lg:gap-6">
         <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">
@@ -195,7 +200,7 @@
     <!-- Pains Baguette -->
     <div id="baguettes" class="mb-10 scroll-mt-24 fade-in-up">
       <h3 class="font-title text-xl text-accent mb-4 border-l-4 border-accent pl-3 fade-in-up">Pains Baguette</h3>
-      <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 lg:grid lg:grid-cols-2 lg:gap-6 lg:overflow-visible">
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:grid-cols-2 lg:gap-6">
         <div class="min-w-[80vw] max-w-xs flex-shrink-0 snap-center bg-blanc rounded-xl shadow-md flex flex-col overflow-hidden group hover:shadow-xl transition-all lg:min-w-0 lg:max-w-none slide-in-right">
           <div class="h-32 bg-gray-100 flex items-center justify-center overflow-hidden"></div>
           <div class="p-4 flex-1 flex flex-col">

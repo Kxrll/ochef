@@ -56,3 +56,17 @@ html { scroll-behavior: smooth; }
     transition: background 0.5s, box-shadow 0.5s;
   }
 } 
+
+@keyframes slidein-menu {
+  from {
+    transform: translateX(100%);
+    opacity: 0.5;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+.animate-slidein-menu {
+  animation: slidein-menu 0.5s cubic-bezier(.4,0,.2,1);
+} 
