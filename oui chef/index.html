@@ -1,1 +1,78 @@
- 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oui Chef! - Les meilleurs burgers artisanaux de la ville</title>
+  <meta name="description" content="Oui Chef! - Restaurant street-food à Clamart. Découvrez nos burgers, plats, salades, desserts et menus gourmands, préparés avec des produits frais.">
+  <!-- Tailwind CSS CDN avec palette personnalisée -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#E30613', // Rouge principal
+            accent: '#F2A900', // Jaune accent
+            noir: '#000000',   // Noir profond
+            blanc: '#FFFFFF',  // Blanc
+          },
+          fontFamily: {
+            title: ['Bebas Neue', 'Anton', 'sans-serif'],
+            body: ['Roboto', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+  <!-- Polices Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=Bebas+Neue:wght@400&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-blanc text-noir font-body">
+  <!-- HEADER -->
+  <!-- ... header identique ... -->
+
+  <!-- HERO SECTION -->
+  <!-- ... hero identique ... -->
+
+  <!-- MENU SECTION -->
+  <section id="menu" class="max-w-7xl mx-auto px-4 py-20">
+    <h2 class="font-title text-4xl md:text-5xl text-primary mb-12 text-center">Notre carte</h2>
+    <div class="fade-in flex flex-col lg:grid lg:grid-cols-2 gap-10 mb-10 relative">
+      <!-- Colonne Burgers -->
+      <div>
+        <h3 class="font-title text-2xl text-primary mb-6 text-center lg:text-left">Burgers (avec frites)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- ... cartes burgers ... -->
+        </div>
+      </div>
+      <!-- Barre horizontale mobile (entre les deux colonnes) -->
+      <div class="block lg:hidden my-8 h-1 w-full bg-gray-200 rounded-full"></div>
+      <!-- Colonne Pains Baguette -->
+      <div>
+        <h3 class="font-title text-2xl text-primary mb-6 text-center lg:text-left">Pains Baguette</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <!-- ... cartes pains baguette ... -->
+        </div>
+      </div>
+      <!-- Barre verticale desktop -->
+      <div class="hidden lg:block menu-separator"></div>
+    </div>
+    <!-- ... le reste du menu ... -->
+  </section>
+
+  <!-- À PROPOS SECTION -->
+  <!-- ... à propos identique ... -->
+
+  <!-- CONTACT SECTION -->
+  <!-- ... contact identique ... -->
+
+  <!-- FOOTER -->
+  <!-- ... footer identique ... -->
+
+  <!-- JS -->
+  <script src="main.js"></script>
+</body>
+</html> 
