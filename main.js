@@ -52,7 +52,10 @@ if (hero) {
 document.querySelectorAll('a[href^="#"]').forEach(link => {
   link.addEventListener('click', function(e) {
     const href = this.getAttribute('href');
-    if (href.length > 1 && document.querySelector(href)) {
+    if (href === '#accueil') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    } else if (href.length > 1 && document.querySelector(href)) {
       e.preventDefault();
       const target = document.querySelector(href);
       window.scrollTo({
