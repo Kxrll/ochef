@@ -31,11 +31,6 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-blanc text-noir font-body">
-  <!-- Présentation rapide du resto tout en haut -->
-  <section class="max-w-2xl mx-auto px-4 py-3 text-center fade-in-up">
-    <p class="text-lg md:text-xl mb-2">Bienvenue chez <span class="font-title text-primary">Oui Chef!</span> à Clamart.</p>
-    <p class="text-base md:text-lg text-noir">Découvrez une expérience street-food moderne, des burgers et plats faits maison avec des produits frais, dans une ambiance conviviale et chaleureuse.<br>Retrouvez-nous au 176 avenue Victor Hugo, 92140 Clamart.</p>
-  </section>
   <!-- HEADER -->
   <header class="fixed w-full z-30 bg-blanc shadow-md">
     <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
@@ -54,7 +49,7 @@
       </button>
     </div>
     <!-- Menu mobile slide-in -->
-    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-gradient-to-b from-accent via-primary/80 to-blanc shadow-2xl z-40 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col pt-20 px-8 space-y-8 text-xl font-bold rounded-l-3xl animate-slidein-menu">
+    <div id="mobile-menu" class="fixed top-0 right-0 h-full w-64 bg-gradient-to-b from-accent via-primary/80 to-accent shadow-2xl z-40 transform translate-x-full transition-transform duration-500 ease-in-out flex flex-col pt-20 px-8 space-y-8 text-xl font-bold rounded-l-3xl">
       <a href="#accueil" class="hover:text-primary transition fade-in-up" style="transition-delay:0.1s">Accueil</a>
       <a href="#menu" class="hover:text-primary transition fade-in-up" style="transition-delay:0.2s">Menu</a>
       <a href="#apropos" class="hover:text-primary transition fade-in-up" style="transition-delay:0.3s">À propos</a>
@@ -332,10 +327,9 @@
 
   <!-- À PROPOS SECTION -->
   <section id="apropos" class="max-w-5xl mx-auto px-4 py-20 flex flex-col md:flex-row items-center gap-12">
-    <div class="fade-in md:w-1/2">
-      <h2 class="font-title text-4xl text-primary mb-4">À propos</h2>
-      <p class="mb-4">Chez <span class="font-title text-primary">Oui Chef!</span>, chaque plat est préparé à la commande avec des produits frais, locaux et de qualité. Notre équipe passionnée revisite les classiques du burger et de la street-food dans une ambiance conviviale. Venez découvrir notre histoire et notre savoir-faire !</p>
-      <p>Ouvert du mardi au dimanche, midi et soir. Sur place ou à emporter.</p>
+    <div class="w-full fade-in-up mb-8 md:mb-0 text-center">
+      <p class="text-lg md:text-xl mb-2">Bienvenue chez <span class="font-title text-primary">Oui Chef!</span> à Clamart.</p>
+      <p class="text-base md:text-lg text-noir">Découvrez une expérience street-food moderne, des burgers et plats faits maison avec des produits frais, dans une ambiance conviviale et chaleureuse.<br>Retrouvez-nous au 176 avenue Victor Hugo, 92140 Clamart.</p>
     </div>
     <div class="fade-in md:w-1/2 flex justify-center">
       <img src="https://images.unsplash.com/photo-1519864600265-abb23847ef2c?auto=format&fit=crop&w=600&q=80" alt="Équipe Oui Chef!" class="rounded-xl shadow-lg w-full max-w-sm zoom-hover" loading="lazy">
